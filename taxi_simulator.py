@@ -8,7 +8,6 @@ from silver_service_taxi import SilverServiceTaxi
 
 menu = "q)uit, c)hoose taxi, d)rive"
 
-
 def main():
     current_taxi = None
     bill_to_date = 0.0
