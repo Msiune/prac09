@@ -5,7 +5,6 @@ Car class
 """
 from taxi import Taxi
 
-
 class SilverServiceTaxi(Taxi):
     """Specialised version of a Car that includes fare costs."""
     flagfall = 4.50

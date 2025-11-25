@@ -3,6 +3,7 @@ CP1404/CP5632 Practical
 band class
 """
 
+
 class Band:
 
     def __init__(self, name=''):

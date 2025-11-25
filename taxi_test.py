@@ -5,6 +5,7 @@ Create object in taxi class
 
 from taxi import Taxi
 
+
 # initialize the taxi object
 my_taxi = Taxi("Prius 1",100)
 

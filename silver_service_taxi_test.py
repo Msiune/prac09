@@ -5,6 +5,7 @@ test silverservicetaxi class
 
 from silver_service_taxi import SilverServiceTaxi
 
+
 # initialise a Silver Service Taxi
 new_taxi = SilverServiceTaxi("Hummer",100,2)
 print(new_taxi)

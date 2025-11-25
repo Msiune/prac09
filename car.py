@@ -3,6 +3,7 @@ CP1404/CP5632 Practical
 Car Class
 """
 
+
 class Car:
     """Represent a Car object."""
 
